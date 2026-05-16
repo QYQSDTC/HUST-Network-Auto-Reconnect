@@ -1,0 +1,32 @@
+{
+  "url": "http://172.18.18.61:8080/eportal/InterFace.do?method=login",
+  "ping_hosts": ["202.114.0.242", "8.8.8.8"],
+  "check_interval": 60,
+  "retry_interval": 10,
+  "max_backoff": 600,
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept-Language": "zh-CN,zh;q=0.9",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Safari/537.36",
+    "Cache-Control": "no-cache",
+    "Connection": "keep-alive",
+    "Content-Length": "218",
+    "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+    "Cookie": "<<填入本机抓包得到的完整 Cookie>>",
+    "Host": "172.18.18.61:8080",
+    "Origin": "http://172.18.18.61:8080",
+    "Pragma": "no-cache",
+    "Referer": "<<填入本机抓包得到的 Referer>>"
+  },
+  "data": {
+    "userId": "<<填入学号>>",
+    "password": "<<填入抓包得到的加密 password>>",
+    "service": "",
+    "queryString": "<<填入抓包得到的 queryString>>",
+    "operatorPwd": "",
+    "operatorUserId": "",
+    "validcode": "",
+    "passwordEncrypt": "true"
+  }
+}

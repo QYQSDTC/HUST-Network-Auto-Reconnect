@@ -1,0 +1,9 @@
+config.json
+*.log
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
